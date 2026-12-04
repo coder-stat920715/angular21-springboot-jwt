@@ -1,0 +1,40 @@
+<div class="card">
+  <div class="toolbar">
+    <div>
+      <h1>Employee management</h1>
+      <p class="muted">Protected Spring Boot API response</p>
+    </div>
+    <button type="button" (click)="logout()">Logout</button>
+  </div>
+
+  @if (loading) {
+    <p>Loading employees...</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error">{{ errorMessage }}</p>
+  }
+
+  @if (!loading && !errorMessage) {
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Department</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (employee of employees; track employee.id) {
+          <tr>
+            <td>{{ employee.id }}</td>
+            <td>{{ employee.name }}</td>
+            <td>{{ employee.email }}</td>
+            <td>{{ employee.department }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>

@@ -1,0 +1,29 @@
+<div class="card">
+  <h1>Banking application</h1>
+  <p class="muted">Sign in to view protected employee records.</p>
+
+  <form (ngSubmit)="login()" #loginForm="ngForm">
+    <div class="field">
+      <label for="username">Username</label>
+      <input id="username" name="username" [(ngModel)]="username"
+             required autocomplete="username">
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password"
+             [(ngModel)]="password" required autocomplete="current-password">
+    </div>
+
+    <button type="submit" [disabled]="loginForm.invalid || loading">
+      {{ loading ? 'Signing in...' : 'Login' }}
+    </button>
+
+    @if (errorMessage) {
+      <p class="error">{{ errorMessage }}</p>
+    }
+  </form>
+
+  <p class="muted">Demo username: <strong>admin</strong></p>
+  <p class="muted">Demo password: <strong>admin123</strong></p>
+</div>

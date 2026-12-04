@@ -1,0 +1,73 @@
+{
+  "hash": "25fb3c9a",
+  "configHash": "533073d7",
+  "lockfileHash": "cc71a112",
+  "browserHash": "c59aec26",
+  "optimized": {
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "a1f1a266",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "09a199d6",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "54a51a4c",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "5fa08a70",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "dd39245c",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "b4b03209",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "bdeab84f",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-QHDLC4VF": {
+      "file": "chunk-QHDLC4VF.js"
+    },
+    "chunk-ZSWYHRRU": {
+      "file": "chunk-ZSWYHRRU.js"
+    },
+    "chunk-XVMA2PSG": {
+      "file": "chunk-XVMA2PSG.js"
+    },
+    "chunk-CHGMPPLF": {
+      "file": "chunk-CHGMPPLF.js"
+    },
+    "chunk-LQZSFXUC": {
+      "file": "chunk-LQZSFXUC.js"
+    },
+    "chunk-GEBJETWL": {
+      "file": "chunk-GEBJETWL.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
+    }
+  }
+}

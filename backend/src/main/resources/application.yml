@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+app:
+  jwt:
+    # Supply a Base64-encoded secret containing at least 32 random bytes.
+    secret: ${JWT_SECRET}
+    expiration-seconds: 900
